@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   nfs-subdir-external-provisioner:
   - apiVersion: v1
+    appVersion: 4.0.7
+    created: "2026-11-28T18:43:02.826692194Z"
+    description: nfs-subdir-external-provisioner is an automatic provisioner that
+      used your *already configured* NFS server, automatically creating Persistent
+      Volumes.
+    digest: 626e7c7f1761223de528d62393b6d3cd14d2304201e428b90dad58f7b953d955
+    home: https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner
+    keywords:
+    - nfs
+    - storage
+    - provisioner
+    kubeVersion: '>=1.9.0-0'
+    name: nfs-subdir-external-provisioner
+    sources:
+    - https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner
+    urls:
+    - https://github.com/Starttoaster/nfs-subdir-external-provisioner/releases/download/nfs-subdir-external-provisioner-4.0.25/nfs-subdir-external-provisioner-4.0.25.tgz
+    version: 4.0.25
+  - apiVersion: v1
     appVersion: 4.0.6
     created: "2026-09-15T22:01:40.211675794Z"
     description: nfs-subdir-external-provisioner is an automatic provisioner that
@@ -134,4 +153,4 @@ entries:
     urls:
     - https://github.com/Starttoaster/nfs-subdir-external-provisioner/releases/download/nfs-subdir-external-provisioner-4.0.18/nfs-subdir-external-provisioner-4.0.18.tgz
     version: 4.0.18
-generated: "2026-09-15T22:01:40.211704578Z"
+generated: "2026-11-28T18:43:02.826728803Z"
